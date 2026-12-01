@@ -45,7 +45,7 @@ Da visão ao universo, do universo às soluções.
 
 ## WebStar System — o cérebro
 
-- **Motor da Reforma Tributária próprio**, com a calculadora oficial integrada como conferência.
+- **Motor da Reforma Tributária próprio**, com a calculadora oficial integrada.
 - Emite **NF-e, NFC-e, NFS-e, CT-e, CT-e OS e MDF-e**, conforme o plano e o município.
 - A nota errada é barrada antes de sair: o XML é **validado contra o XSD oficial antes de transmitir**.
 - **Estoque, compras por XML, financeiro e caixa integrados**; o seu contador recebe o XML automaticamente.
@@ -114,14 +114,13 @@ negócios do Distrito Federal desde 2017. Criou o WebStar System e lidera o ecos
 
 O código do ecossistema é privado; a forma de trabalhar, não.
 
-A documentação de negócio está no repositório privado `universowebstar/webstar-docs`. Os repositórios de produto
-permanecem na conta `webstar-system`.
+A documentação de negócio está em nossos repositórios privado.
 
 - Histórico legível e changelog atualizados em cada entrega.
 - Dependências vigiadas com Dependabot nos repositórios em que isso estiver ligado.
 - Uma identidade só: um Design System alimenta o WebStar System, o WebStar CRM e os sites.
 
-<sub>Stack: Laravel e PHP 8.3 · FastAPI e Python 3.12 · React e TypeScript · Angular, Ionic, Capacitor e Electron · MariaDB e Redis.</sub>
+<sub>Stack: Laravel e PHP  · FastAPI e Python  · React e TypeScript · Angular, Ionic, Capacitor e Electron · MariaDB e Redis.</sub>
 
 ## Fale com a WebStar
 
